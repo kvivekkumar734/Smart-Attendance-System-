@@ -52,7 +52,7 @@ def style_base_layout():
             #MainMenu, footer, header {
                 visibility: hidden;
             }
-                
+               
             .block-container {
                 padding-top:1.5rem !important;    
             }
@@ -63,9 +63,51 @@ def style_base_layout():
                 line-height:1.1 1important;
                 margin-bottom:0rem !important;
             }
-                
-
-            h2 {
+            
+        /* Label color - black */
+        .stTextInput label, .stTextInput label p {
+            color: black !important;
+            font-weight: 600 !important;
+        }
+        
+        /* Placeholder color - white */
+        .stTextInput input::placeholder {
+            color: white !important;
+            opacity: 1 !important;
+        }
+                /* Input box background - white */
+        .stTextInput input {
+            background-color: #ffffff !important;
+            color: #e8305a !important;
+            border-radius: 8px !important;
+        }
+        
+        /* Placeholder text - reddish pink */
+        .stTextInput input::placeholder {
+            color: #e8305a !important;
+            opacity: 1 !important;
+        }
+          /* Yeh fix karega black part ko — wrapper div */
+        .stTextInput div[data-baseweb="input"] {
+            background-color: #ffffff !important;
+        }
+        
+        /* Eye button ka background bhi white */
+        .stTextInput div[data-baseweb="input"] > div {
+            background-color: #ffffff !important;
+        }
+        
+        /*Eye icon color */
+        .stTextInput div[data-baseweb="input"] button {
+            background-color: #ffffff !important;
+            color: #e8305a !important;
+       }
+        /* Input text color - white */
+        .stTextInput input {
+            color: red !important;
+       }
+    
+        h2 {
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 2rem !important;
                 line-height:0.9 !important;

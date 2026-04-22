@@ -22,9 +22,12 @@ def header_dashboard():
     logo_url = "https://i.ibb.co/YTYGn5qV/logo.png"
     
     st.markdown(f"""
+        <style>
+            .snapclass-title {{ color: #5865f2 !important; text-align: left; }}
+        </style>
         <div style="display:flex; align-items:center; justify-content:center; gap:10px">
             <img src='{logo_url}' style='height:85px;' />
-            <h2 style='text-align:left; color:#5865F2'>SNAP<br/>CLASS</h1>
+            <h2 class='snapclass-title'>SNAP<br/>CLASS</h2>
         </div>   
                 
                 """, unsafe_allow_html=True)

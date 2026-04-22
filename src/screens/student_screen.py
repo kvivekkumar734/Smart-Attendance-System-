@@ -25,5 +25,7 @@ def student_screen():
     st.space()
     
     st.header('Login using FaceID', text_alignment='center')
-    st.camera_input("position Your face to the center")
+    photo_source = st.camera_input("position Your face to the center")
+    if photo_source :
+        np.array(Image.open(photo_source))
     footer_dashboard()

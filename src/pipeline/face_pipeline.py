@@ -28,7 +28,7 @@ def get_face_embeddings(image_np) :
         shape = sp(image_np , face)
         face_descriptor = facerac.compute_face_descriptor(image_np , shape , 1) # size encoding
 
-        encodings.append(np.array , (face_descriptor))
+        encodings.append(np.array(face_descriptor))
     return encodings
 
 @st.cache_resource
@@ -61,7 +61,7 @@ def get_trained_model() :
 
 
 
-def train_clasifier() :
+def train_classifier() :
     st.cache_resource.clear()
     model_data = get_trained_model()
     return bool(model_data)
